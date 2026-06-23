@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+    margin: 0;
+}
+
+.card-like {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+#botao-coracao {
+    font-size: 3rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+#botao-coracao:hover {
+    transform: scale(1.1); /* Dá um leve zoom ao passar o mouse */
+}
+
+/* Quando o coração estiver "vazio" (desativado), ele fica cinza */
+.coracao-vazio {
+    filter: grayscale(100%);
+    opacity: 0.6;
+}
+
+/* Quando ganhar a classe "curtido", ele volta a ter cor total */
+.curtido {
+    filter: grayscale(0%);
+    opacity: 1;
+    animation: pulsar 0.3s ease-in-out;
+}
+
+/* Animação bonitinha de clique */
+@keyframes pulsar {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.3); }
+    100% { transform: scale(1); }
+}
+
+p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-top: 10px;
+}
